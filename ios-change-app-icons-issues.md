@@ -1,3 +1,6 @@
+Same issues:
+
+https://www.reddit.com/r/iOSProgramming/comments/i5dc2j/set_alternate_icon_name_app_store_rejection/
 # swift code
 `
 UIApplication.shared.setAlternateIconName(nil) { [weak self] error in

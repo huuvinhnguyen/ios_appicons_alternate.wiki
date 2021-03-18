@@ -1,5 +1,6 @@
 # swift code
-`UIApplication.shared.setAlternateIconName(nil) { [weak self] error in
+`
+UIApplication.shared.setAlternateIconName(nil) { [weak self] error in
                             
                             if let error = error {
                                 self?.handleError(error: error)
@@ -10,7 +11,8 @@
                                 close()
 
                             }
-                        }`
+                        }
+`
 # Demo: 
 https://github.com/AnmolMalpani/AlternativeIconDemo
 https://github.com/ivanhjel/ChangeAppIconProgramatically

@@ -1,3 +1,16 @@
+# swift code
+`UIApplication.shared.setAlternateIconName(nil) { [weak self] error in
+                            
+                            if let error = error {
+                                self?.handleError(error: error)
+                                print("#ErrorIcon: \(error.localizedDescription)")
+                            } else {
+                                
+                                dismiss(animated: true, completion: nil)
+                                close()
+
+                            }
+                        }`
 # Demo: 
 https://github.com/AnmolMalpani/AlternativeIconDemo
 https://github.com/ivanhjel/ChangeAppIconProgramatically
